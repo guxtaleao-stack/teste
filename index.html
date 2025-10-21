@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Hora Da Estrela</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      background: linear-gradient(to bottom, #f9f9f9, #ececec);
+      color: #111;
+      line-height: 1.6;
+      padding: 40px 30px;
+      margin: auto;
+      background-image: repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 29px,
+        rgba(0, 0, 0, 0.03) 30px
+      );
+      background-attachment: fixed;
+      max-width: 1000px;
+      position: relative;
+    }
+
+    body::before,
+    body::after {
+      content: '';
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: 10px;
+      background: repeating-linear-gradient(
+        180deg,
+        #ddd,
+        #ddd 10px,
+        #f9f9f9 10px,
+        #f9f9f9 20px
+      );
+      z-index: -1;
+    }
+
+    body::before {
+      left: 0;
+    }
+
+    body::after {
+      right: 0;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px 30px;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    header h2 {
+      font-weight: normal;
+      font-size: 1.4em;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    blockquote {
+      font-style: italic;
+      font-size: 1.1em;
+      color: #444;
+      margin: 10px auto 30px;
+      max-width: 600px;
+    }
+
+    .about {
+      text-align: center;
+      margin-bottom: 60px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .about p {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 40px;
+    }
+
+    .person {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      min-height: 500px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .person:hover {
+      transform: scale(1.03);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    }
+
+    .person h2 {
+      font-size: 1.6em;
+      margin-bottom: 5px;
+      text-align: center;
+    }
+
+    .person h3 {
+      font-weight: normal;
+      font-size: 1em;
+      color: #777;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    .dates {
+      font-style: italic;
+      text-align: center;
+      color: #999;
+      margin-bottom: 15px;
+    }
+
+    .bio, .posthumous {
+      text-align: justify;
+      font-size: 1em;
+      line-height: 1.6;
+      padding: 0 10px;
+      margin-bottom: 15px;
+    }
+
+    .posthumous {
+      font-weight: bold;
+      color: #444;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 80px;
+      padding: 40px 20px;
+      font-style: italic;
+      color: #666;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2em;
+      }
+
+      .cards {
+        gap: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Reconhecidos Tarde Demais</h1>
+    <h2>Histórias de quem só foi visto após partir</h2>
+    <blockquote>“A morte é um encontro consigo mesmo. A morte é nupcial.”<br>— Clarice Lispector</blockquote>
+  </header>
+
+  <section class="about">
+    <p>
+      Este site foi inspirado no livro <em>A Hora da Estrela</em>, de Clarice Lispector, que narra a invisibilidade de uma mulher comum em meio à indiferença do mundo. Aqui reunimos artistas, pensadores e criadores cuja genialidade foi ignorada em vida, mas celebrada depois da morte.
+    </p>
+    <p>
+      <strong>"Ela nasceu com maus antecedentes e agora parecia uma filha de um não-sei-o-quê com ar de se desculpar por ocupar espaço."</strong>
+    </p>
+  </section>
+
+  <section class="cards">
+
+    <div class="person">
+      <h2>Vincent van Gogh</h2>
+      <h3>Pintor</h3>
+      <div class="dates">1853 — 1890</div>
+      <p class="bio">Vincent van Gogh viveu atormentado pela própria sensibilidade. Apesar de ter criado mais de 2.000 obras — entre quadros, desenhos e esboços — durante sua curta vida, vendeu apenas uma pintura. Seus dias eram marcados por crises de depressão e solidão. A miséria o acompanhou até o fim, culminando em sua morte por suicídio aos 37 anos, em completo anonimato.</p>
+      <p class="posthumous">Décadas após sua morte, Van Gogh tornou-se um dos pintores mais influentes da história da arte ocidental. Seus traços vibrantes e emocionais ecoam em museus, livros e estudos. O Museu Van Gogh, em Amsterdã, é um dos mais visitados do mundo, e seus quadros alcançam valores astronômicos em leilões internacionais.</p>
+    </div>
+
+    <div class="person">
+      <h2>Emily Dickinson</h2>
+      <h3>Poetisa</h3>
+      <div class="dates">1830 — 1886</div>
+      <p class="bio">Emily Dickinson viveu a maior parte de sua vida em reclusão, escrevendo compulsivamente em cadernos escondidos. De sua obra monumental — quase 1.800 poemas — apenas uma dezena foi publicada em vida, todas sem seu nome. Sua escrita introspectiva e fragmentada passou despercebida por um mundo que não compreendia sua profundidade.</p>
+      <p class="posthumous">Hoje, Dickinson é reconhecida como uma das maiores poetisas de todos os tempos. Suas obras são estudadas globalmente e suas frases ecoam em diversas línguas. A delicadeza e intensidade de sua visão de mundo influenciaram gerações de escritores e pensadores.</p>
+    </div>
+
+    <div class="person">
+      <h2>Franz Kafka</h2>
+      <h3>Escritor</h3>
+      <div class="dates">1883 — 1924</div>
+      <p class="bio">Kafka viveu uma vida interior intensa, lutando contra a burocracia, a solidão e o medo do fracasso. Publicou poucos textos e deixou ordens para que seus manuscritos fossem destruídos após sua morte. Felizmente, seu amigo Max Brod ignorou seu pedido e publicou as obras, que revelaram uma mente profunda e visionária.</p>
+      <p class="posthumous">Hoje, Kafka é símbolo de uma era e seu nome virou adjetivo: "kafkiano". Suas obras, como "A Metamorfose" e "O Processo", são estudadas em escolas e universidades, e sua visão do absurdo e da opressão moderna continua atual e inquietante.</p>
+    </div>
+
+    <div class="person">
+      <h2>Vivian Maier</h2>
+      <h3>Fotógrafa</h3>
+      <div class="dates">1926 — 2009</div>
+      <p class="bio">Babá por profissão, artista por vocação silenciosa. Vivian Maier documentou, com sua câmera Rolleiflex, a vida urbana americana do século XX. Suas dezenas de milhares de negativos ficaram esquecidas em um depósito até serem descobertas por acaso, anos após sua morte.</p>
+      <p class="posthumous">A sensibilidade com que capturava pessoas comuns e cenas do cotidiano transformou Maier em um ícone da fotografia de rua. Suas exposições percorrem o mundo e documentários revelaram ao público a vida de uma mulher tão invisível quanto genial.</p>
+    </div>
+
+    <div class="person">
+      <h2>Gregor Mendel</h2>
+      <h3>Monge e Cientista</h3>
+      <div class="dates">1822 — 1884</div>
+      <p class="bio">Mendel conduziu experimentos com ervilhas em um mosteiro, descobrindo as leis básicas da hereditariedade. No entanto, seus estudos foram ignorados ou mal interpretados durante sua vida. Sua linguagem científica estava além do entendimento de muitos de seus contemporâneos.</p>
+      <p class="posthumous">A redescoberta de seus trabalhos, no início do século XX, revolucionou a biologia. Hoje, é considerado o pai da genética, e seus princípios estão presentes em tudo, da medicina moderna à agricultura contemporânea.</p>
+    </div>
+
+    <div class="person">
+      <h2>Stieg Larsson</h2>
+      <h3>Jornalista e Escritor</h3>
+      <div class="dates">1954 — 2004</div>
+      <p class="bio">Larsson dedicou sua vida ao jornalismo investigativo, combatendo grupos extremistas na Suécia. Após o expediente, escrevia romances em segredo. Morreu repentinamente antes de ver a publicação de sua trilogia Millennium, que havia enviado a uma editora dias antes.</p>
+      <p class="posthumous">Seus livros se tornaram um fenômeno editorial global, vendendo mais de 100 milhões de cópias. As adaptações cinematográficas consolidaram sua obra como referência do suspense moderno, mesmo que ele nunca tenha vivido esse reconhecimento.</p>
+    </div>
+
+  </section>
+
+  <footer>
+    Este site é um tributo àquelas vidas que floresceram tarde demais para serem vistas.<br>
+    Porque como Macabéa, muitos só brilham depois que já não estão mais aqui.
+  </footer>
+
+</body>
+</html>
